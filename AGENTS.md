@@ -1,7 +1,7 @@
 # LayerBiz Agent Instructions (AGENTS.md) 
 
 This file defines the core behavioral rules and standards for all AI pair programming assistants working on the LayerBiz codebase.
-
+.
 ---
 
 ## 1. Technical Writing & Blog Content Standards
